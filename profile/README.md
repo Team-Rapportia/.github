@@ -1,73 +1,63 @@
-# Team Rapportia
+🌿 Team Rapportia
+=================
 
-多摩エリア密着・大学発DXパッケージ事業。地方個人店向けに「Webサイト制作 + LINE予約 + MEO + 撮影代行 + コンサル」を統合提供します。
+### 地域のお店の「想い」を、デジタルの力で未来へつなぐ。
+
+[![Organization](https://img.shields.io/badge/GitHub-Team%20Rapportia-1E3A5F?style=for-the-badge&logo=github)](https://github.com/Team-Rapportia) [![制作 / WP](https://img.shields.io/badge/制作-Team%20Rapportia%20WP-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://github.com/Team-Rapportia-WP) [![開発 / LAB](https://img.shields.io/badge/開発-Team%20Rapportia%20LAB-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://github.com/Team-Rappotia-LAB)
 
 ---
 
-## 拠点と営業エリア
+✨ 私たちについて
+---------
 
-- **拠点**: 多摩大学多摩キャンパス（東京都多摩市聖ヶ丘）
+**Team Rapportia** は、多摩大学発の学生チームが運営する、地域密着の **DX パッケージ事業**です。
+
+多摩エリアの個人店・こだわりのお店に向けて、**Webサイト制作・LINE予約・MEO対策・撮影代行・コンサルティング** をひとつにまとめてお届けしています。
+
+「良いお店なのに、なかなか知ってもらえない」、「デジタルは難しそうで踏み出せない」── そんな声に、企画から公開後の運用まで一気通貫で寄り添います。
+
+### 🌐 つくる
+
+WordPress を軸に、お店の「らしさ」が伝わる Web サイトを制作。公開後もご自身で更新できます。
+
+### 📱 つなぐ
+
+LINE LIFF を使った予約フォームや MEO 対策で、お店とお客様の接点を増やします。
+
+### 📸 届ける
+
+プロ品質の撮影代行と継続的なコンサルティングで、お店の魅力をしっかり届けます。
+
+---
+
+📍 拠点と営業エリア
+---------
+
+- **拠点**: 多摩大学 多摩キャンパス（東京都多摩市聖ヶ丘）
 - **営業エリア**: 大学から半径30km圏（多摩・八王子・町田・相模原北部・調布・府中・川崎北部）
 
 ---
 
-## リポジトリ一覧
+🏛 オーガナイゼーション構成
+-------------
 
-### 🔴 本部
+Team Rapportia の活動は、役割ごとに 3 つの GitHub 組織で運営しています。
 
-事業全体の経営文書・戦略・運用台帳。アクセスは経営者のみ。
-
-| リポジトリ | 役割 |
+| 組織 | 役割 |
 |---|---|
-| [team-rapportia](https://github.com/Team-Rapportia/team-rapportia) | 戦略ドキュメント・商談資料・運用手順・契約書テンプレ・採用書類 |
+| 🌿 **[Team Rapportia](https://github.com/Team-Rapportia)** | 事業全体のハブ。戦略・共通基盤・各クライアントのリポジトリを管理 |
+| 🌿 **[Team Rapportia WP](https://github.com/Team-Rapportia-WP)** | Web サイト制作と、公開後の長期サポート |
+| 🔬 **[Team Rapportia LAB](https://github.com/Team-Rappotia-LAB)** | ローカル開発・実験・新技術の検証 |
 
-### 🟢 共通項目
+---
 
-全クライアント横断で利用する共通基盤。開発担当チームがアクセス。
+🛠 このオーガナイゼーションについて
+-------------------
+
+この **Team-Rapportia** は、事業全体を支える**開発用の GitHub 組織**です。共通基盤や各クライアントのソースコード・開発作業は、この組織配下のリポジトリで管理されています。
 
 | リポジトリ | 役割 |
 |---|---|
 | [rapportia-base-theme](https://github.com/Team-Rapportia/rapportia-base-theme) | WordPress 親テーマ。新規顧客のフォーク元 |
 | [rapportia-liff](https://github.com/Team-Rapportia/rapportia-liff) | LINE LIFF 予約フォーム（全顧客共通） |
-
-### 🔵 クライアント
-
-各クライアント個別のWebサイト・カスタマイズ。担当スタッフのみアクセス。
-
-| リポジトリ | 業種 | プラン |
-|---|---|---|
-| [demo-cake](https://github.com/Team-Rapportia/demo-cake) | ケーキ屋（架空） | デモ・ショーケース |
-
-新規クライアントは `client-NNN-{エリア}-{店名}` の命名規則で追加していきます。
-
----
-
-## サービス構成
-
-| プラン | 月額 | 想定月商 | 主なターゲット |
-|---|---|---|---|
-| Light | ¥15,000〜¥20,000 | ¥40〜¥80万 | 自宅開業・1人美容室 |
-| **Standard**（中核） | **¥40,000** | **¥80〜¥150万** | **個人飲食店・個人ケーキ屋** |
-| Premium | ¥70,000 | ¥150〜¥250万 | 複数スタッフ美容室・繁盛店 |
-| Enterprise | ¥120,000 | ¥250万〜 | 居酒屋・多店舗 |
-
----
-
-## 技術スタック
-
-| 層 | ツール |
-|---|---|
-| Web | WordPress + rapportia-base-theme |
-| 予約 | Amelia (Standard) / Amelia Pro (Premium) / Cal.com Cloud (Enterprise) |
-| 顧客向けフォーム | LINE LIFF + Next.js（Vercel） |
-| 決済 | Stripe Checkout（デポジット制） |
-| サーバー | ConoHa WING（1顧客1契約） |
-| 統合管理 | MainWP |
-
----
-
-## 運用方針
-
-- 各クライアントは独立リポジトリで管理（セキュリティ最優先）
-- 親テーマは契約時バージョンで凍結、バグ発生時のみ個別対応
-- 学生スタッフは業務委託契約、担当クライアントのみアクセス権付与
+| [demo-cake](https://github.com/Team-Rapportia/demo-cake) | ケーキ屋デモ・ショーケース（架空） |
