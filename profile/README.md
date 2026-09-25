@@ -1,18 +1,15 @@
 <div align="center">
 
-# 🌿 Team Rapportia
+# 🏗 Team Rapportia
 
-### 地域のお店の「想い」を、デジタルの力で未来へつなぐ。
+### 建設業専門・採用サイト制作（買い切り）
 
 <br>
 
-[![Organization](https://img.shields.io/badge/GitHub-Team%20Rapportia-1E3A5F?style=for-the-badge&logo=github)](https://github.com/Team-Rapportia)
-[![WordPress](https://img.shields.io/badge/WordPress-サイト制作-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://github.com/Team-Rapportia-WP)
-[![Docker](https://img.shields.io/badge/開発-LAB-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://github.com/Team-Rappotia-LAB)
+[![Website](https://img.shields.io/badge/Web-team--rapportia.com-1E3A5F?style=for-the-badge)](https://team-rapportia.com/)
 
 </div>
 
-<br>
 <br>
 
 ---
@@ -23,37 +20,12 @@
 
 <br>
 
-**Team Rapportia** は、多摩大学発の学生チームが運営する、地域密着の **DX パッケージ事業**です。
+**Team Rapportia** は、**建設業（土木一式・舗装）の中小企業に向けて、採用サイトを制作する**チームです。
 
 <br>
 
-多摩エリアの個人店・こだわりのお店のために、**Webサイト制作・LINE予約・MEO対策・撮影代行・コンサルティング** をひとつにまとめてお届けしています。
-
-<br>
-
-<br>
-
-「良いお店なのに、なかなか新しいお客様に知ってもらえない」、「デジタルは難しそうで、何から始めればいいか分からない」  
-
-そんな声に応え、企画から公開後の運用まで、一気通貫でお店に寄り添います。
-
-<br>
-
-### 🌐 つくる
-
-WordPress を軸に、お店の「らしさ」が伝わる Web サイトを制作。公開後もご自身で更新できます。
-
-<br>
-
-### 📱 つなぐ
-
-LINE LIFF を使った予約フォームや MEO 対策で、お店とお客様の接点を増やします。
-
-<br>
-
-### 📸 届ける
-
-プロ品質の撮影代行と継続的なコンサルティングで、お店の魅力をしっかり届けます。
+施工管理の人材紹介手数料は、1人あたり年収の30〜35%かかります。
+私たちは、応募につながる**自社の採用ページ**をつくり、その費用を「毎回払う紹介料」から「一度きりの自社資産」に置き換えるお手伝いをしています。
 
 <br>
 
@@ -61,41 +33,20 @@ LINE LIFF を使った予約フォームや MEO 対策で、お店とお客様�
 
 <br>
 
-## 📍 拠点と営業エリア
+## 🧱 サービス内容
 
 <br>
 
-多摩大学 多摩キャンパス（東京都多摩市聖ヶ丘）を拠点に、大学から半径 30km 圏 ── 多摩・八王子・町田・相模原北部・調布・府中・川崎北部を中心に活動しています。
+| 項目 | 内容 |
+|---|---|
+| 対象 | 建設業（土木一式・舗装）の中小企業 |
+| 制作物 | 採用サイト（会社概要／事業内容／募集要項／応募フォーム） |
+| 料金 | **買い切り 35万円・月額費用なし** |
+| 名義 | サーバー・ドメインは**御社名義**でお渡しします |
 
 <br>
 
----
-
-<br>
-
-## 🏛 3つのオーガナイゼーション
-
-<br>
-
-Team Rapportia の活動は、役割ごとに 3 つの GitHub 組織で運営しています。
-
-<br>
-
-### 🌿 [Team Rapportia](https://github.com/Team-Rapportia)
-
-事業全体のハブ。共通基盤と各クライアントのリポジトリを管理します。
-
-<br>
-
-### 🌿 [Team Rapportia WP](https://github.com/Team-Rapportia-WP)
-
-Web サイトの制作と、公開後の長期サポートを担います。
-
-<br>
-
-### 🔬 [Team Rapportia LAB](https://github.com/Team-Rappotia-LAB)
-
-ローカルでの開発・実験・新しい技術の検証を行います。
+詳しくは公式サイト **[team-rapportia.com](https://team-rapportia.com/)** をご覧ください。
 
 <br>
 
@@ -107,6 +58,8 @@ Web サイトの制作と、公開後の長期サポートを担います。
 
 <br>
 
-この **Team-Rapportia** は、事業全体を支える**開発用の GitHub 組織**です。共通基盤や各クライアントのソースコード・開発作業は、この組織配下のリポジトリで管理されています。
+この **Team-Rapportia** は、事業を支える**開発用の GitHub 組織**です。採用サイトのテンプレートや社内ツールのソースコードを管理しています。
 
 <br>
+
+> 以前取り組んでいた店舗向け（飲食店・洋菓子店など）の Web 制作・LINE予約事業は、2026年9月に終了し、現在は建設業の採用サイト制作に専念しています。
